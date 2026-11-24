@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **仓库说明（非原作者 / 仅作留档）**：本仓库最初仅作为个人留档 Fork 自原作者仓库。由于原仓库已被删除，GitHub 自动将本仓库设为新的根仓库。**本人并非本项目原作者，也不负责后续功能维护。**
+>
+> - 本仓库仅作留档保存，原则上不处理 Issue 与 Pull Request。
+> - 如需继续使用或二次开发，请自由 Fork，也可前往 [Forks](../../forks) 或 [Pull Requests](../../pulls) 查看社区其他维护者的更新版本。
+
 <div align="center">
 
 <img src="./website/logo.png" alt="WorkMami" width="88" />
